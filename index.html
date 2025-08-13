@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InfiTech Creatives - Your All-in-One Tech, Design & Learning Partner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>InfiTech <span class="text-primary">Creatives</span></h2>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+                <li><a href="#services" class="nav-link" data-page="services">Services</a></li>
+                <li><a href="#courses" class="nav-link" data-page="courses">Courses</a></li>
+                <li><a href="#about" class="nav-link" data-page="about">About</a></li>
+                <li><a href="#contact" class="nav-link" data-page="contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <main id="home" class="page active">
+        <!-- Hero Section -->
+        <section class="hero gradient-bg-red">
+            <div class="container">
+                <div class="hero-content reveal">
+                    <h1>Your All-in-One Tech, Design & Learning Partner</h1>
+                    <p>Empowering individuals, startups and local businesses with tailored IT solutions, creative design services, and comprehensive digital skills training.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" data-page="services">Explore Services</button>
+                        <button class="btn btn-secondary" data-page="courses">View Courses</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Snippet -->
+        <section class="about-snippet">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="reveal">
+                        <img src="https://source.unsplash.com/600x400/?technology,office" alt="About Us" class="about-img">
+                    </div>
+                    <div class="reveal">
+                        <h2>About InfiTech Creatives</h2>
+                        <p>InfiTech Creatives bridges technology and creativity, empowering individuals, startups and local businesses with tailored IT solutions and creative services.</p>
+                        <p>Founded by Mr. Aarish, we focus on innovation, design excellence, support, and affordability to help our clients achieve their digital goals.</p>
+                        <button class="btn btn-primary" data-page="about">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Services -->
+        <section class="featured-services gradient-bg-blue">
+            <div class="container">
+                <h2 class="section-title reveal">Our Core Services</h2>
+                <div class="services-grid">
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <h3>Computer & IT Services</h3>
+                        <p>Complete IT support including Windows installation, troubleshooting, network setup, and technical consultancy for homes and offices.</p>
+                        <button class="btn btn-outline" data-page="services">Learn More</button>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3>Graphic Design Services</h3>
+                        <p>Professional design solutions including brand identity, posters, social media creatives, and complete visual branding packages.</p>
+                        <button class="btn btn-outline" data-page="services">Learn More</button>
+                    </div>
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h3>Digital Marketing Services</h3>
+                        <p>Social media management, business promotions, Google Business Profile setup, and comprehensive digital marketing campaigns.</p>
+                        <button class="btn btn-outline" data-page="services">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Courses -->
+        <section class="featured-courses">
+            <div class="container">
+                <h2 class="section-title reveal">Popular Courses</h2>
+                <div class="courses-carousel-container">
+                    <div class="courses-carousel" id="coursesCarousel">
+                        <div class="course-card reveal">
+                            <h3>Professional Diploma in Computer & Digital Skills</h3>
+                            <div class="course-meta">
+                                <span class="duration">4-6 Months</span>
+                                <span class="mode">Offline | Practical + Theory</span>
+                            </div>
+                            <p>Comprehensive course covering computer operations, office automation, graphic designing, web development, and AI tools.</p>
+                            <div class="course-price">Contact for Fees</div>
+                            <button class="btn btn-primary" data-page="courses">View Details</button>
+                        </div>
+                        <div class="course-card reveal">
+                            <h3>Frontend Developer Pro Course</h3>
+                            <div class="course-meta">
+                                <span class="duration">4 Months</span>
+                                <span class="mode">Offline / Hybrid / Online</span>
+                            </div>
+                            <p>Complete frontend development training with HTML, CSS, JavaScript, React.js, and real-world projects.</p>
+                            <div class="course-price">₹22,000 – ₹24,000</div>
+                            <button class="btn btn-primary" data-page="courses">View Details</button>
+                        </div>
+                        <div class="course-card reveal">
+                            <h3>Professional Graphic Design Course</h3>
+                            <div class="course-meta">
+                                <span class="duration">4 Months</span>
+                                <span class="mode">Offline / Hybrid</span>
+                            </div>
+                            <p>Master graphic design with CorelDRAW, Adobe Photoshop, Illustrator, and AI tools for portfolio building.</p>
+                            <div class="course-price">₹20,000 – ₹22,000</div>
+                            <button class="btn btn-primary" data-page="courses">View Details</button>
+                        </div>
+                        <div class="course-card reveal">
+                            <h3>Basic Frontend Coding Course</h3>
+                            <div class="course-meta">
+                                <span class="duration">2 Months</span>
+                                <span class="mode">Offline / Online / Hybrid</span>
+                            </div>
+                            <p>Get started with web development through HTML, CSS, JavaScript basics and mini projects.</p>
+                            <div class="course-price">₹5,999</div>
+                            <button class="btn btn-primary" data-page="courses">View Details</button>
+                        </div>
+                    </div>
+                    <div class="carousel-nav">
+                        <button class="carousel-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                        <button class="carousel-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials gradient-bg-red">
+            <div class="container">
+                <h2 class="section-title reveal">What Our Students Say</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial reveal">
+                        <p>"InfiTech Creatives transformed my career. The frontend development course was comprehensive and practical. Now I'm working as a freelance developer!"</p>
+                        <div class="testimonial-author">
+                            <strong>Rahul Sharma</strong>
+                            <span>Frontend Developer</span>
+                        </div>
+                    </div>
+                    <div class="testimonial reveal">
+                        <p>"Excellent graphic design course! The instructors are knowledgeable and the hands-on approach helped me build a strong portfolio. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <strong>Priya Singh</strong>
+                            <span>Graphic Designer</span>
+                        </div>
+                    </div>
+                    <div class="testimonial reveal">
+                        <p>"Great IT support services. They solved all our office computer issues quickly and professionally. Their technical expertise is impressive."</p>
+                        <div class="testimonial-author">
+                            <strong>Anil Kumar</strong>
+                            <span>Business Owner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact CTA -->
+        <section class="contact-cta">
+            <div class="container">
+                <div class="cta-content reveal">
+                    <h2>Ready to Get Started?</h2>
+                    <p>Contact us today to discuss your IT needs, design projects, or course enrollment</p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary" data-page="contact">Contact Us</button>
+                        <a href="https://wa.me/917900942486" class="btn btn-secondary" target="_blank" rel="noopener">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Services Page -->
+    <main id="services" class="page">
+        <section class="page-hero gradient-bg-blue">
+            <div class="container">
+                <div class="hero-content reveal">
+                    <h1>Our Services</h1>
+                    <p>Comprehensive IT solutions, creative design services, and digital marketing to help your business thrive</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-detailed">
+            <div class="container">
+                <div class="service-section reveal">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <h2>Computer & IT Services</h2>
+                    </div>
+                    <div class="service-grid">
+                        <div class="service-item">Windows Installation & Troubleshooting</div>
+                        <div class="service-item">MS Office & Essential Software Setup</div>
+                        <div class="service-item">Driver, Printer & Internet Configuration</div>
+                        <div class="service-item">Basic Computer Training (1-2 Month Courses)</div>
+                        <div class="service-item">PC/Laptop Assembly & Lab Setup</div>
+                        <div class="service-item">IT Support for Schools, Hospitals, and Small Offices</div>
+                        <div class="service-item">System Troubleshooting & Maintenance</div>
+                        <div class="service-item">Network Setup and Configuration (Wi-Fi, LAN, VPN)</div>
+                        <div class="service-item">Hardware & Software Installation and Upgrades</div>
+                        <div class="service-item">Printer, Scanner & Peripheral Support</div>
+                        <div class="service-item">Internet Connectivity Issues & Router Configuration</div>
+                        <div class="service-item">Technical Consultancy for Homes & Offices</div>
+                        <div class="service-item">Remote Desktop Assistance & On-Site Support</div>
+                        <div class="service-item">Regular IT Health Checkups</div>
+                        <div class="service-item">Computer & Laptop Repair</div>
+                        <div class="service-item">Data Backup & Recovery</div>
+                    </div>
+                </div>
+
+                <div class="service-section reveal">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h2>Graphic Design Services</h2>
+                    </div>
+                    <div class="service-grid">
+                        <div class="service-item">Poster, Banner & Flyer Design</div>
+                        <div class="service-item">Complete Brand Identity Kits</div>
+                        <div class="service-item">Letterheads / Call Cards</div>
+                        <div class="service-item">Brochures, Menus & Booklets</div>
+                        <div class="service-item">Visiting Cards, ID Cards & Invitations</div>
+                        <div class="service-item">Social Media Creative Design</div>
+                        <div class="service-item">Freelance Custom Design Projects</div>
+                        <div class="service-item">Cover Arts, etc.</div>
+                        <div class="service-item">Banner Printing</div>
+                    </div>
+                </div>
+
+                <div class="service-section reveal">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h2>Digital Marketing Services</h2>
+                    </div>
+                    <div class="service-grid">
+                        <div class="service-item">Social Media Account Management (Facebook, Instagram)</div>
+                        <div class="service-item">Business Promotions (Posters, Campaigns, Ads)</div>
+                        <div class="service-item">Google Business Profile Setup</div>
+                        <div class="service-item">WhatsApp & SMS Marketing Campaigns</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Courses Page -->
+    <main id="courses" class="page">
+        <section class="page-hero gradient-bg-red">
+            <div class="container">
+                <div class="hero-content reveal">
+                    <h1>Our Courses</h1>
+                    <p>Comprehensive digital skills training to boost your career and business</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="courses-filter">
+            <div class="container">
+                <div class="filter-tabs reveal">
+                    <input type="radio" id="all" name="filter" value="all" checked>
+                    <label for="all" class="filter-tab">All Courses</label>
+                    
+                    <input type="radio" id="basic" name="filter" value="basic">
+                    <label for="basic" class="filter-tab">Basic</label>
+                    
+                    <input type="radio" id="diploma" name="filter" value="diploma">
+                    <label for="diploma" class="filter-tab">Diploma</label>
+                    
+                    <input type="radio" id="frontend" name="filter" value="frontend">
+                    <label for="frontend" class="filter-tab">Frontend</label>
+                    
+                    <input type="radio" id="graphic" name="filter" value="graphic">
+                    <label for="graphic" class="filter-tab">Graphic</label>
+                    
+                    <input type="radio" id="pro" name="filter" value="pro">
+                    <label for="pro" class="filter-tab">Pro</label>
+                </div>
+            </div>
+        </section>
+
+        <section class="courses-list">
+            <div class="container">
+                <div class="courses-grid" id="coursesGrid">
+                    <!-- Courses will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- About Page -->
+    <main id="about" class="page">
+        <section class="page-hero gradient-bg-blue">
+            <div class="container">
+                <div class="hero-content reveal">
+                    <h1>About InfiTech Creatives</h1>
+                    <p>Bridging technology and creativity to empower your digital future</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-content">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="reveal">
+                        <img src="https://source.unsplash.com/600x400/?technology,team" alt="Our Team" class="about-img">
+                    </div>
+                    <div class="reveal">
+                        <h2>Our Story</h2>
+                        <p>InfiTech Creatives was founded with a vision to bridge the gap between technology and creativity. We believe that in today's digital world, everyone deserves access to quality IT services, professional design solutions, and comprehensive digital skills training.</p>
+                        <p>Founded by Mr. Aarish, our company has grown from a small startup to a trusted partner for individuals, startups, and local businesses across Muzaffarnagar and beyond.</p>
+                        <h3>Our Mission</h3>
+                        <p>InfiTech Creatives bridges technology and creativity, empowering individuals, startups and local businesses with tailored IT solutions and creative services.</p>
+                    </div>
+                </div>
+
+                <div class="values-section reveal">
+                    <h2>Our Core Values</h2>
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <h3>Innovation</h3>
+                            <p>We stay ahead of the curve with the latest technologies and creative trends</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <h3>Design Excellence</h3>
+                            <p>Every project meets the highest standards of quality and creativity</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i class="fas fa-hands-helping"></i>
+                            </div>
+                            <h3>Support</h3>
+                            <p>We provide ongoing support and guidance to ensure your success</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon">
+                                <i class="fas fa-dollar-sign"></i>
+                            </div>
+                            <h3>Affordability</h3>
+                            <p>Quality services and training at prices that won't break your budget</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-section reveal">
+                    <h2>Our Journey</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-date">2020</div>
+                            <div class="timeline-content">
+                                <h3>Foundation</h3>
+                                <p>InfiTech Creatives was founded by Mr. Aarish with a vision to provide quality IT services and training</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">2021</div>
+                            <div class="timeline-content">
+                                <h3>Service Expansion</h3>
+                                <p>Added graphic design services and digital marketing solutions to our portfolio</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">2022</div>
+                            <div class="timeline-content">
+                                <h3>Course Launch</h3>
+                                <p>Launched comprehensive digital skills training programs for students and professionals</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-date">2023</div>
+                            <div class="timeline-content">
+                                <h3>Growth & Recognition</h3>
+                                <p>Served hundreds of clients and trained numerous students in digital skills</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contact Page -->
+    <main id="contact" class="page">
+        <section class="page-hero gradient-bg-red">
+            <div class="container">
+                <div class="hero-content reveal">
+                    <h1>Contact Us</h1>
+                    <p>Get in touch for IT support, design services, or course enrollment</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-content">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="contact-form-container reveal">
+                        <h2>Send us a Message</h2>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <select id="subject" name="subject" class="form-control" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="it-services">IT Services</option>
+                                    <option value="design-services">Design Services</option>
+                                    <option value="courses">Course Enrollment</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info reveal">
+                        <h2>Get in Touch</h2>
+                        <div class="contact-cards">
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i class="fab fa-whatsapp"></i>
+                                </div>
+                                <h3>WhatsApp</h3>
+                                <p>+91 7900942486</p>
+                                <a href="https://wa.me/917900942486" target="_blank" rel="noopener" class="btn btn-outline">Chat Now</a>
+                            </div>
+                            
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <h3>Email</h3>
+                                <p>infitechcreatives@gmail.com</p>
+                                <a href="mailto:infitechcreatives@gmail.com" class="btn btn-outline">Send Email</a>
+                            </div>
+                            
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <h3>Address</h3>
+                                <p>16/1, Gangaram Pura, Sarwat Gate, Muzaffarnagar 251002</p>
+                                <a href="https://maps.google.com/?q=16/1,+Gangaram+Pura,+Sarwat+Gate,+Muzaffarnagar+251002" target="_blank" rel="noopener" class="btn btn-outline">Get Directions</a>
+                            </div>
+                        </div>
+
+                        <div class="map-container">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3481.234567890123!2d77.7123456789012!3d29.4567890123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjnCsDI3JzI0LjQiTiA3N8KwNDInNDQuNCJF!5e0!3m2!1sen!2sin!4v1234567890123" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>InfiTech <span class="text-primary">Creatives</span></h3>
+                    <p>Your trusted partner for IT services, creative design, and digital skills training.</p>
+                    <div class="social-links">
+                        <a href="#" target="_blank" rel="noopener"><i class="fab fa-facebook"></i></a>
+                        <a href="#" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home" data-page="home">Home</a></li>
+                        <li><a href="#services" data-page="services">Services</a></li>
+                        <li><a href="#courses" data-page="courses">Courses</a></li>
+                        <li><a href="#about" data-page="about">About</a></li>
+                        <li><a href="#contact" data-page="contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li>IT Support</li>
+                        <li>Graphic Design</li>
+                        <li>Digital Marketing</li>
+                        <li>Web Development Training</li>
+                        <li>Computer Skills</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 7900942486</li>
+                        <li><i class="fas fa-envelope"></i> infitechcreatives@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Muzaffarnagar, UP</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 InfiTech Creatives. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Course Modal -->
+    <dialog class="modal" id="courseModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle"></h2>
+                <button class="modal-close" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Course details will be populated here -->
+            </div>
+        </div>
+    </dialog>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
